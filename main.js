@@ -278,6 +278,13 @@ function formatModifiedDate(value) {
   return Number.isNaN(date.getTime()) ? "" : date.toLocaleString();
 }
 
+function toEverythingQuery(query) {
+  const value = query.trim();
+  if (!value || /[:=<>!|"*?]/.test(value)) return value;
+  const terms = value.split(/\s+/).filter(Boolean);
+  return terms.length > 1 ? `*${terms.join("*")}*` : value;
+}
+
 function queryEverything(serverUrl, query, resultCount, offset, onRequest) {
   let endpoint;
   try {
@@ -290,7 +297,7 @@ function queryEverything(serverUrl, query, resultCount, offset, onRequest) {
   }
   endpoint.pathname = "/";
   endpoint.search = "";
-  endpoint.searchParams.set("search", query);
+  endpoint.searchParams.set("search", toEverythingQuery(query));
   endpoint.searchParams.set("offset", String(offset));
   endpoint.searchParams.set("count", String(resultCount));
   endpoint.searchParams.set("json", "1");
@@ -530,7 +537,7 @@ class EverythingSearchView extends ItemView {
     }
     if (this.frame) {
       const params = new URLSearchParams({
-        search: query,
+        search: toEverythingQuery(query),
         offset: "0",
         count: String(this.plugin.settings.resultCount),
       });

@@ -47,10 +47,10 @@
   background: var(--interactive-accent);
   color: var(--text-on-accent);
 }
-.workspace-leaf-content[data-type="file-explorer"] .es-folder-target,
-.workspace-leaf-content[data-type="file-explorer"] .es-root-target {
+body .workspace-leaf-content[data-type="file-explorer"] .nav-files-container .es-folder-target,
+body .workspace-leaf-content[data-type="file-explorer"] .nav-files-container.es-root-target {
   box-shadow: inset 0 0 0 2px var(--interactive-accent);
-  background: var(--text-selection) !important;
+  background: var(--text-selection);
   border-radius: var(--radius-s);
 }
 .es-folder-target::after, .es-root-target::after {
@@ -68,9 +68,9 @@
   padding: 8px;
 }
 
-.workspace-leaf-content[data-type="file-explorer"] .everything-search-located {
-  background-color: var(--text-selection) !important;
-  color: var(--text-normal) !important;
+body .workspace-leaf-content[data-type="file-explorer"] .nav-files-container .everything-search-located {
+  background-color: var(--text-selection);
+  color: var(--text-normal);
   box-shadow: inset 3px 0 0 var(--interactive-accent);
   border-radius: var(--radius-s);
   font-weight: 600;

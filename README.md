@@ -14,6 +14,7 @@ The plugin is designed for Obsidian on Windows desktop. It connects to Everythin
 - Open files, folders, or their containing folder from the context menu.
 - Copy a file's complete path from the context menu.
 - Import a result into a selected vault folder from the context menu.
+- Search destination folders with the same ordered partial matching, including names such as `BaiduNetdiskDownload` when you type `Baidu Download`.
 - Drag a result onto a folder in the Obsidian file explorer to import it there.
 - Detect an existing copy in the vault and reveal, select, scroll to, and highlight it in the file explorer.
 - Keep an import record in the vault so later searches can find the imported copy.
@@ -52,7 +53,7 @@ The shortcut is registered inside Obsidian. If Windows, another application, or 
 
 ## Importing and locating files
 
-Right-click a result outside the vault and choose **Import into Obsidian vault**. Select the vault root or an existing folder. You can also search for a folder or enter a new relative path such as `Assets/Audio`, then choose **Create and import**.
+Right-click a result outside the vault and choose **Import into Obsidian vault**. Select the vault root or an existing folder. The destination picker uses ordered partial matching, so `Baidu Download` can find a folder named `BaiduNetdiskDownload`. You can also enter a new relative path such as `Assets/Audio`, then choose **Create and import**.
 
 You can drag a result's name or icon onto a folder in the left file explorer. Dropping on empty space imports to the vault root. Dropping on a note or its filename does not start an import.
 

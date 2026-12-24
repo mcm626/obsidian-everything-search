@@ -9,6 +9,7 @@ The plugin is designed for Obsidian on Windows desktop. It connects to Everythin
 - Toggle the search sidebar with `Ctrl+Space` from the Obsidian window.
 - Press `Ctrl+Space` again to close the plugin sidebar while keeping the query, results, and scroll position.
 - Search automatically after a short pause while you type or paste.
+- Match multi-word searches as ordered, partial text, so `Baidu Download` can find `BaiduNetdiskDownload`.
 - Load more results as you approach the bottom of the list.
 - Open files, folders, or their containing folder from the context menu.
 - Copy a file's complete path from the context menu.
@@ -42,7 +43,7 @@ The settings page also includes an **Open test page** button and a feedback emai
 ## Usage
 
 1. Focus the Obsidian window and press `Ctrl+Space` to open the sidebar.
-2. Type a file name, extension, folder name, or other search text. Results update automatically after a short pause.
+2. Type a file name, extension, folder name, or other search text. Results update automatically after a short pause. Multi-word text uses ordered partial matching, so `Baidu Download` can find `BaiduNetdiskDownload`.
 3. Press `Enter` when you want to refresh immediately. Clearing the search box clears the results.
 4. Scroll near the bottom to load the next page, or use **Load more** when it is shown.
 5. Press `Ctrl+Space` again to close the sidebar. Press `Esc` while the plugin has focus for the same action.

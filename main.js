@@ -58,10 +58,20 @@ function validFolder(folder) {
     !/^[.]|[.]$|[\\<>:"|?*\x00-\x1f]|^(con|prn|aux|nul|com[1-9]|lpt[1-9])(\.|$)/i.test(part)));
 }
 
+function matchesOrderedTerms(value, query) {
+  let position = 0;
+  for (const term of query.toLowerCase().split(/\s+/).filter(Boolean)) {
+    const found = value.toLowerCase().indexOf(term, position);
+    if (found < 0) return false;
+    position = found + term.length;
+  }
+  return true;
+}
+
 function folderChoices(paths, input) {
   const query = input.trim().replace(/\\/g, "/");
   const lower = query.toLowerCase();
-  const results = paths.filter(p => p.toLowerCase().includes(lower))
+  const results = paths.filter(p => matchesOrderedTerms(p, query))
     .map(folder => ({folder}));
   const exact = results.findIndex(item => item.folder.toLowerCase() === lower);
   if (exact > 0) results.unshift(...results.splice(exact, 1));

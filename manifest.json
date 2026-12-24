@@ -1,7 +1,7 @@
 {
   "id": "everything-search-sidebar",
   "name": "Everything Search",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "minAppVersion": "1.5.7",
   "description": "Search files instantly with Everything, then import them into or locate them in your vault.",
   "author": "小明",

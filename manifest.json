@@ -1,9 +1,9 @@
 {
   "id": "everything-search-sidebar",
   "name": "Everything Search",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "minAppVersion": "1.5.7",
-  "description": "Search files instantly with Everything, then import them into or locate them in your Obsidian vault.",
+  "description": "Search files instantly with Everything, then import them into or locate them in your vault.",
   "author": "小明",
   "isDesktopOnly": true
 }
